@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light dark; }
+body { @apply bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100; }
+.container { @apply max-w-6xl mx-auto px-4; }
+.nav { @apply border-b border-gray-200 dark:border-gray-800; }
+.nav a { @apply px-3 py-2 hover:underline; }
+.badge { @apply inline-flex items-center rounded-md px-2 py-0.5 text-xs font-medium bg-gray-100 dark:bg-gray-800; }
